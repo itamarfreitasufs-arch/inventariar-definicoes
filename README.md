@@ -33,7 +33,7 @@ Ao relatar um problema, indique a versão usada, o trecho autorizado, a classifi
 
 ## Autoria e citação
 
-Consulte [CITATION.cff](CITATION.cff) para citar o protocolo. Este repositório ainda não traz arquivo de licença; até a decisão do autor, não presumir permissão para redistribuição ou adaptação.
+Consulte [CITATION.cff](CITATION.cff) para citar o protocolo. Protocolo, grade e documentação sob CC BY 4.0; `agents/openai.yaml` sob MIT. Veja [LICENSE.md](LICENSE.md).
 
 ## Referências
 
