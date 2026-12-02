@@ -1,5 +1,10 @@
 # Histórico de desenvolvimento
 
+## Não publicado — 2 de dezembro de 2026
+
+- `references/grade.csv` ganha as colunas `estatuto` e `acesso`, conforme a ficha-padrão do ecossistema (ver Perelman, `docs/ficha-padrao-ecossistema.md`). O estatuto foi derivado das próprias anotações da coluna `ancora` ("subdivisão operacional", "extensão operacional", "antecedente por analogia", "Conversa 02"); o acesso fica a preencher pelo autor.
+- Sem mudança nas regras, nas fórmulas ou na classificação e sem novos ensaios.
+
 ## 0.2.4 — 11 de novembro de 2026 — experimental
 
 - Corrige o pedido padrão de `agents/openai.yaml`, que ainda chamava `$inventariar-definicoes`; o nome da skill é `sager` desde o [commit 493ccc9](https://github.com/itamarfreitasufs-arch/inventariar-definicoes/commit/493ccc99aff4bcbe13f1d84fa047c39bd3cc1e64), de 10 de novembro de 2026.

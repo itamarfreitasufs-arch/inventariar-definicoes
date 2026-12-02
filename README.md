@@ -8,7 +8,7 @@ Esta skill ajuda a descobrir **como um texto define um termo**. Você indica uma
 
 A [grade de 18 rubricas e 29 fórmulas](references/grade.csv) resulta da leitura da antologia *Essays on Definition*, organizada por Juan C. Sager (2000), e da adaptação desses modos de definir à análise de textos acadêmicos. Entre eles estão classe geral e diferença, enumeração, finalidade, contraste e relação entre entidades.
 
-A distinção entre **categorias históricas**, **conceitos históricos** e **nomes próprios** vem de Jörn Rüsen (2007, pp. 92–94). O [protocolo](SKILL.md) retomou essa distinção a partir da exposição de Itamar Freitas no estudo “Conceitos históricos” (2014, pp. 66–67). A classificação descreve o que a passagem faz. A semelhança formal com uma definição clássica, por si só, não demonstra influência histórica.
+A distinção entre **categorias históricas**, **conceitos históricos** e **nomes próprios** vem de Jörn Rüsen (2007, pp. 92–94). O [protocolo](SKILL.md) retomou essa distinção a partir da exposição de Itamar Freitas no estudo “Conceitos históricos” (2014, pp. 66–67). Cada fórmula da grade indica sua âncora, o **estatuto** do uso (âncora, adaptação, subdivisão ou extensão operacional, ou decisão autoral) e o **acesso** à obra, este ainda a preencher. A classificação descreve o que a passagem faz. A semelhança formal com uma definição clássica, por si só, não demonstra influência histórica.
 
 ## O que pode entregar
 
