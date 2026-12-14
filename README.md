@@ -2,6 +2,8 @@
 
 Protocolo de **Itamar Freitas**, versão **0.2.4 experimental**, formalizado com assistência de IA.
 
+Parte do [IAEduca](https://iaeduca.online/), tarefa "Definir categorias".
+
 Esta skill ajuda a descobrir **como um texto define um termo**. Você indica uma palavra ou expressão e fornece o texto. O assistente localiza as passagens relevantes, distingue definições de simples menções e mostra quais operações o autor emprega para definir. A consulta pode ser aplicada a artigos, capítulos e livros.
 
 ## Em que se baseia
@@ -33,7 +35,7 @@ Ao relatar um problema, indique a versão usada, o trecho autorizado, a classifi
 
 ## Autoria e citação
 
-Consulte [CITATION.cff](CITATION.cff) para citar o protocolo. Este repositório ainda não traz arquivo de licença; até a decisão do autor, não presumir permissão para redistribuição ou adaptação.
+© 2026 Itamar Freitas. Protocolo e documentação sob [CC BY 4.0](LICENSE.md): compartilhar e adaptar é permitido com atribuição e indicação de alterações.
 
 ## Referências
 
