@@ -8,4 +8,6 @@ authors:
   - family-names: Freitas
     given-names: Itamar
     affiliation: Universidade Federal de Sergipe
+    orcid: "https://orcid.org/0000-0002-0605-7214"
 repository-code: "https://github.com/itamarfreitasufs-arch/inventariar-definicoes"
+license: CC-BY-4.0
